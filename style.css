@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color:rgb(255, 239, 219);
+    text-align: center;
+    font-family: "Inter Tight", sans-serif;
+}
+
+
+
+h2 {
+    color: rgb(28, 75, 132);
+}
+
+img{
+    width: 500px ;
+}
+
+h3 {
+    background-color: rgb(28, 75, 132);
+    padding: 12px;
+    margin: auto 10px;
+    border-radius: 10px;
+    font-weight: 200;
+    font-size: 28px;
+    color: #fff9f9;
+}
+
+p {
+    color: rgb(1, 1, 101);
+}
+
+#suede {
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+}
+hr style="border: 2px solid red;"
+h3 {
+  font-weight: 1100;
+}
+
+
+
